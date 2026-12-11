@@ -41,7 +41,7 @@ The CarRental platform is built with modern technologies:
   - Express.js
   - MongoDB
 
-  # 🚀 Getting Started
+# 🚀 Getting Started
 
 Follow these instructions to set up for development.
 
@@ -54,7 +54,7 @@ Follow these instructions to set up for development.
    git clone https://github.com/yourusername/Car-Rental.git
    ```
 
-   **Backend**
+**Backend**
 
 2. **Set up environment variables (backend)**:
    - Create a `.env` file in the `/server` directory
@@ -72,7 +72,7 @@ Follow these instructions to set up for development.
    cd server
    npm install
    ``` 
-4. Start the backend
+4. **Start the backend**:
    ```bash
    npm run server
    ``` 
@@ -118,7 +118,7 @@ Follow these instructions to set up for development.
 4. **Managing Bookings**:
    - View past and current bookings
 
-### 🤵 Vahaka Partner App
+### 🤵 Owner
 
 1. **Authentication**:
    - Sign up as owner or log in
