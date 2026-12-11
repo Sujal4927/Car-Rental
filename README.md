@@ -56,7 +56,7 @@ Follow these instructions to set up for development.
 
 **Backend**
 
-2. **Set up environment variables (backend)**:
+1. **Set up environment variables (backend)**:
    - Create a `.env` file in the `/server` directory
    - Add your environment variables:
    ```
@@ -67,12 +67,12 @@ Follow these instructions to set up for development.
    IMAGEKIT_URL_ENDPOINT=your_imagekit_url_endpoint
    ```
 
-3. **Set up the backend server**:
+2. **Set up the backend server**:
    ```bash
    cd server
    npm install
    ``` 
-4. **Start the backend**:
+3. **Start the backend**:
    ```bash
    npm run server
    ``` 
@@ -94,7 +94,7 @@ Follow these instructions to set up for development.
    cd client
    npm install
    ```
-4. Start the frontend
+4. **Start the frontend**:
    ```bash
    npm run dev
    ``` 
