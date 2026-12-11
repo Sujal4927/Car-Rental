@@ -1,2 +1,2 @@
 # CarRental
-Welcome to the CarRental car booking platform! 
+Welcome to CarRental a car booking platform! 
